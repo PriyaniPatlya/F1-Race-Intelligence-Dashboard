@@ -5,7 +5,7 @@ An end-to-end Business Intelligence and Motorsport Analytics project analyzing *
 ---
 
 ## 🔗 Live Interactive Demo
-- **Interactive Tableau Dashboard:** [View Live F1 Race Intelligence Dashboard on Tableau Public](https://public.tableau.com/) *(Replace with your exact Tableau Public share link)*
+- **Interactive Tableau Dashboard: https://public.tableau.com:9443/views/f1_17960695688930/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 - **Interactive 7-Point Story:** [View F1 Race Intelligence Executive Story on Tableau Public](https://public.tableau.com/) *(Replace with your exact Tableau Story share link)*
 
 ---
