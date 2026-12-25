@@ -56,6 +56,8 @@ F1-Race-Intelligence-Dashboard/
 ---
 
 ## 🚀 How to Run the Companion Python Template
+https://docs.google.com/document/d/1Mh-EOjOmlPthnUvGpJTwakIv2uXIcRF5/edit?usp=drivesdk&ouid=117523128833269397040&rtpof=true&sd=true
+
 If you want to run the lightweight Python/Streamlit version locally alongside Tableau:
 ```bash
 pip install streamlit pandas plotly openpyxl
