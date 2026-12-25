@@ -1,22 +1,22 @@
 # 🏎️ Formula 1 Race Intelligence Dashboard
 
-An end-to-end Business Intelligence and Motorsport Analytics project analyzing **29 circuits**, **10 constructors**, **17 seasons**, and **6,464 race outcomes** using **Tableau Public** and a 5-table relational Formula 1 dataset.
+An end-to-end Business Intelligence and Motorsport Analytics project analyzing 29 circuit, 10 constructors, 17 seasons, and 6,464 race outcomes using Tableau Public and a 5-table relational Formula 1 dataset.
 
 ---
 
 ## 🔗 Live Interactive Demo
-- **Interactive Tableau Dashboard: https://public.tableau.com:9443/views/f1_17960695688930/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-- **Interactive 7-Point Story:** [View F1 Race Intelligence Executive Story on Tableau Public](https://public.tableau.com/) *(Replace with your exact Tableau Story share link)*
+Interactive Tableau Dashboard: https://public.tableau.com/views/f1_17960695688930/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+Interactive 7-Point Story:View F1 Race Intelligence Executive Story on Tableau https://public.tableau.com/views/f1_17960695688930/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ---
 
 ## 📊 Executive KPIs & Highlights
 | Metric | Value | Description |
 | :--- | :--- | :--- |
-| **Competing Teams** | **10** | Distinct Formula 1 constructors analyzed |
-| **Seasons in Play** | **17** | Distinct championship seasons covered |
-| **Race Outcomes Logged** | **6,464** | Granular driver-race classification records |
-| **Circuits Showcased** | **29** | Global Grand Prix circuits across **24** countries |
+| **Competing Teams** | 10 | Distinct Formula 1 constructors analyzed |
+| **Seasons in Play** | 17 | Distinct championship seasons covered |
+| **Race Outcomes Logged** | 6,464 | Granular driver-race classification records |
+| **Circuits Showcased** | 29 | Global Grand Prix circuits across 24 countries |
 
 ---
 
